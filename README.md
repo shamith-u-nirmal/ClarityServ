@@ -13,7 +13,8 @@ Built for **Problem #6: Ambiguity Identification and Resolution in Natural Langu
 the **Smart Inventory Intelligence** problem.
 
 <img width="1917" height="912" alt="Screenshot 2026-11-29 005440" src="https://github.com/user-attachments/assets/294c2bb1-c190-4ba5-9f03-8b9b4152efc1" />
-<img width="1920" height="1080" alt="Screenshot 2026-11-29 005535" src="https://github.com/user-attachments/assets/02c32074-d75c-49dc-a962-37095c38c90e" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-29 005558" src="https://github.com/user-attachments/assets/6a1a6ccf-329d-4f3b-8750-99713ff4fd47" />
+
 
 
 ---
