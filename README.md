@@ -1,4 +1,4 @@
-# AmbiRes: Ambiguity Resolver + Smart Inventory
+# ClarityServ: Ambiguity Resolver + Smart Inventory
 
 **Finds ambiguity in a sentence, uses context to resolve it, and asks a short clarifying question only when it has to.**
 It works on everyday English, and on vague planner commands in a factory inventory system.
@@ -35,8 +35,6 @@ the **Smart Inventory Intelligence** problem.
 
 Every sentence goes through the same five steps:
 
-<img width="1186" height="962" alt="WhatsApp Image 2026-11-27 at 6 56 44 PM" src="https://github.com/user-attachments/assets/49451aee-b75f-4f9b-b81b-58f580e755c1" />
-
 | Step | What happens | File |
 |---|---|---|
 | **Detect** | Six detectors look for six kinds of ambiguity (below) | `ambires/detectors.py` |
@@ -45,7 +43,7 @@ Every sentence goes through the same five steps:
 | **Clarify** | Builds a short multiple-choice question from the readings | `ambires/clarify.py` |
 | **Update** | Applies the user's answer (a letter or free text) and moves on | `ambires/pipeline.py` |
 
-
+<img width="1186" height="962" alt="WhatsApp Image 2026-11-27 at 6 56 44 PM" src="https://github.com/user-attachments/assets/49451aee-b75f-4f9b-b81b-58f580e755c1" />
 
 
 **Six kinds of ambiguity detected**
@@ -74,7 +72,7 @@ Two settings control the behaviour:
 Needs **Python 3.10 or newer**.
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/shamith-u-nirmal/ClarityServ>
 cd ambires-starter
 
 python -m venv .venv
@@ -119,6 +117,8 @@ The app has four tabs:
 A manufacturer must ship each order by its **Customer Request Date (CRD)**. This tab reads a stream of
 inventory and order events, warns planners early, and turns their vague commands into the exact purchase
 order they meant. **Nothing is ordered until a named person approves it.**
+<img width="1920" height="1080" alt="Screenshot 2026-11-29 005535" src="https://github.com/user-attachments/assets/4179470c-f223-4184-894e-255ad2764a8d" />
+
 
 ```mermaid
 flowchart LR
@@ -167,6 +167,9 @@ python -m eval.run_eval data/dev_seed.jsonl --tau 0.65     # ambiguity pipeline 
 python -m eval.command_eval --show                         # inventory commands
 python -m eval.inventory_eval --seeds 20                   # inventory engine
 ```
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-29 005655" src="https://github.com/user-attachments/assets/c2eb5a8b-e7cf-4812-aadf-118698a246e4" />
+
 
 **Ambiguity pipeline** (61 cases from the 48-item dev set; each ASK item counted once per reading)
 
