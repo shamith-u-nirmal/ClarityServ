@@ -35,16 +35,7 @@ the **Smart Inventory Intelligence** problem.
 
 Every sentence goes through the same five steps:
 
-```mermaid
-flowchart LR
-    A[Sentence + context] --> B[Detect<br/>possible ambiguities]
-    B --> C[Score<br/>each reading]
-    C --> D{Confidence<br/>at least tau?}
-    D -- yes --> E[RESOLVE<br/>pick the best reading]
-    D -- no --> F[ASK<br/>A or B question]
-    F --> G[Update<br/>with the answer]
-    B -- nothing found --> H[PROCEED]
-```
+<img width="1186" height="962" alt="WhatsApp Image 2026-11-27 at 6 56 44 PM" src="https://github.com/user-attachments/assets/49451aee-b75f-4f9b-b81b-58f580e755c1" />
 
 | Step | What happens | File |
 |---|---|---|
@@ -54,7 +45,7 @@ flowchart LR
 | **Clarify** | Builds a short multiple-choice question from the readings | `ambires/clarify.py` |
 | **Update** | Applies the user's answer (a letter or free text) and moves on | `ambires/pipeline.py` |
 
-<img width="1186" height="962" alt="WhatsApp Image 2026-11-27 at 6 56 44 PM" src="https://github.com/user-attachments/assets/49451aee-b75f-4f9b-b81b-58f580e755c1" />
+
 
 
 **Six kinds of ambiguity detected**
