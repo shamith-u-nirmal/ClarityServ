@@ -1,0 +1,38 @@
+{
+  "_about": "Inventory word list for the planner command box. 'words' works like data/lexicon.json (one ambiguous word, its meanings, clue words). 'vague' lists vague phrases: the pattern finds the phrase, each reading is one thing the planner could mean, and the cues are clue words that point to that reading (in the command or in the alert being replied to). The system only asks when the readings would lead to DIFFERENT purchase orders.",
+  "words": {
+    "order": {
+      "pos": ["NOUN"],
+      "senses": [
+        {"id": "order.customer", "gloss": "a customer order (what we must ship)", "prior": 0.6,
+         "cues": ["customer", "client", "ship", "shipped", "shipping", "crd", "due", "late", "dispatch", "promised", "deadline"]},
+        {"id": "order.purchase", "gloss": "a purchase order to a supplier (what we are waiting for)", "prior": 0.4,
+         "cues": ["supplier", "vendor", "po", "arrive", "arriving", "eta", "incoming", "receive", "received", "bought", "purchase"]}
+      ]
+    }
+  },
+  "vague": {
+    "low": {
+      "type": "scope",
+      "pattern": "\\b(?:the\\s+)?(?:low(?:[- ]stock)?|running low|short|shortages?)(?:\\s+(?:items?|materials?|ones|things|stuff|stock))?\\b",
+      "readings": [
+        {"id": "low:net", "label": "below safety stock after counting incoming POs and open orders (the warning's rule)", "prior": 0.34,
+         "cues": ["net", "availability", "incoming", "allocated", "warning", "alert", "flagged", "safety", "overall", "counting"]},
+        {"id": "low:shelf", "label": "physically below safety stock on the shelf right now", "prior": 0.33,
+         "cues": ["shelf", "shelves", "physically", "physical", "warehouse", "floor", "bins", "counted", "sitting", "empty"]},
+        {"id": "low:orders", "label": "only the ones holding up customer orders", "prior": 0.33,
+         "cues": ["order", "orders", "customer", "customers", "crd", "due", "late", "blocking", "backlog", "deadline", "ship"]}
+      ]
+    },
+    "restock": {
+      "type": "quantity",
+      "pattern": "\\b(?:re-?stock|top[- ]?up|replenish|refill|re-?order|buy more|order more|stock up|buy)\\b",
+      "readings": [
+        {"id": "qty:min", "label": "just enough to get back to safety stock (the minimum)", "prior": 0.55,
+         "cues": ["minimum", "just", "least", "small", "cheap", "budget", "cash", "quick", "bare", "only"]},
+        {"id": "qty:lead", "label": "safety stock plus the demand expected before the next delivery", "prior": 0.45,
+         "cues": ["lead", "until", "next", "delivery", "cover", "weeks", "month", "upcoming", "plenty", "bulk", "ahead", "forecast"]}
+      ]
+    }
+  }
+}

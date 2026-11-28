@@ -1,0 +1,60 @@
+{
+  "bank": {"pos": ["NOUN"], "senses": [
+    {"id": "bank.finance", "gloss": "a financial institution", "prior": 0.6,
+     "cues": ["money", "cash", "deposit", "loan", "account", "atm", "salary", "withdraw", "cheque", "check", "manager", "interest", "credit"]},
+    {"id": "bank.river", "gloss": "the side of a river", "prior": 0.4,
+     "cues": ["river", "water", "fish", "fishing", "boat", "shore", "flood", "stream", "picnic", "grass", "swim", "mud"]}]},
+  "bat": {"pos": ["NOUN"], "senses": [
+    {"id": "bat.animal", "gloss": "a flying mammal", "prior": 0.5,
+     "cues": ["cave", "fly", "wing", "night", "nocturnal", "vampire", "animal", "zoo", "fruit"]},
+    {"id": "bat.sport", "gloss": "a club used in cricket or baseball", "prior": 0.5,
+     "cues": ["cricket", "baseball", "ball", "hit", "swing", "match", "pitch", "wicket", "player", "kit"]}]},
+  "bass": {"pos": ["NOUN"], "senses": [
+    {"id": "bass.music", "gloss": "low-pitched music or a bass guitar", "prior": 0.6,
+     "cues": ["guitar", "music", "band", "speaker", "song", "play", "amp", "sound", "concert"]},
+    {"id": "bass.fish", "gloss": "a kind of fish", "prior": 0.4,
+     "cues": ["fish", "lake", "catch", "caught", "fishing", "hook", "river", "cook", "grill"]}]},
+  "date": {"pos": ["NOUN"], "senses": [
+    {"id": "date.calendar", "gloss": "a day on the calendar", "prior": 0.5,
+     "cues": ["calendar", "deadline", "schedule", "day", "month", "exam", "meeting", "fix", "submission"]},
+    {"id": "date.romantic", "gloss": "a romantic outing", "prior": 0.3,
+     "cues": ["dinner", "girlfriend", "boyfriend", "romantic", "movie", "nervous", "flowers", "crush"]},
+    {"id": "date.fruit", "gloss": "the sweet fruit of a palm", "prior": 0.2,
+     "cues": ["fruit", "eat", "sweet", "palm", "dessert", "dry", "ramadan"]}]},
+  "pitch": {"pos": ["NOUN"], "senses": [
+    {"id": "pitch.ground", "gloss": "a sports ground", "prior": 0.4,
+     "cues": ["cricket", "football", "match", "grass", "ground", "curator", "batting", "rain"]},
+    {"id": "pitch.presentation", "gloss": "a sales or startup presentation", "prior": 0.4,
+     "cues": ["investor", "startup", "slides", "client", "sales", "deck", "funding", "idea"]},
+    {"id": "pitch.sound", "gloss": "how high or low a sound is", "prior": 0.2,
+     "cues": ["voice", "sound", "note", "music", "sing", "tone", "frequency"]}]},
+  "light": {"pos": ["ADJ"], "senses": [
+    {"id": "light.weight", "gloss": "not heavy", "prior": 0.5,
+     "cues": ["carry", "weight", "heavy", "kg", "bag", "lift", "pack", "luggage"]},
+    {"id": "light.colour", "gloss": "pale in colour", "prior": 0.5,
+     "cues": ["colour", "color", "blue", "shade", "paint", "dark", "pale", "wall"]}]},
+  "charge": {"pos": ["NOUN", "VERB"], "senses": [
+    {"id": "charge.fee", "gloss": "a price or fee", "prior": 0.4,
+     "cues": ["price", "fee", "pay", "cost", "bill", "rupees", "money", "extra", "delivery"]},
+    {"id": "charge.battery", "gloss": "electrical charge of a battery", "prior": 0.35,
+     "cues": ["phone", "battery", "charger", "power", "plug", "laptop", "percent"]},
+    {"id": "charge.legal", "gloss": "a formal accusation", "prior": 0.25,
+     "cues": ["police", "court", "crime", "accused", "arrest", "judge", "lawyer"]}]},
+  "python": {"pos": ["NOUN", "PROPN"], "senses": [
+    {"id": "python.language", "gloss": "the programming language", "prior": 0.7,
+     "cues": ["code", "program", "programming", "script", "install", "library", "pip", "bug", "function", "error"]},
+    {"id": "python.snake", "gloss": "a large snake", "prior": 0.3,
+     "cues": ["snake", "zoo", "reptile", "bite", "forest", "cage", "scales"]}]},
+  "spring": {"pos": ["NOUN"], "senses": [
+    {"id": "spring.season", "gloss": "the season after winter", "prior": 0.5,
+     "cues": ["season", "flowers", "winter", "summer", "march", "april", "bloom", "weather"]},
+    {"id": "spring.coil", "gloss": "a metal coil", "prior": 0.3,
+     "cues": ["metal", "coil", "mattress", "machine", "compress", "pen", "bounce"]},
+    {"id": "spring.water", "gloss": "a natural water source", "prior": 0.2,
+     "cues": ["water", "hot", "mountain", "source", "drink", "bath"]}]},
+  "match": {"pos": ["NOUN"], "senses": [
+    {"id": "match.game", "gloss": "a sports game", "prior": 0.6,
+     "cues": ["team", "score", "win", "lost", "stadium", "cricket", "football", "tickets", "player"]},
+    {"id": "match.fire", "gloss": "a stick for lighting fire", "prior": 0.4,
+     "cues": ["fire", "light", "candle", "box", "burn", "strike", "stove", "smoke"]}]}
+}

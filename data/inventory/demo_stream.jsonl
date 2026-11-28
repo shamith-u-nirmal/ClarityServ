@@ -1,0 +1,982 @@
+{"event_id": "E00001", "ts": "2026-12-01T00:00:00", "type": "stock_count", "payload": {"sku": "STEEL-SHEET", "qty": 480}}
+{"event_id": "E00002", "ts": "2026-12-01T00:00:00", "type": "stock_count", "payload": {"sku": "STEEL-ROD", "qty": 320}}
+{"event_id": "E00003", "ts": "2026-12-01T00:00:00", "type": "stock_count", "payload": {"sku": "AL-COIL", "qty": 240}}
+{"event_id": "E00004", "ts": "2026-12-01T00:00:00", "type": "stock_count", "payload": {"sku": "CU-WIRE", "qty": 1000}}
+{"event_id": "E00005", "ts": "2026-12-01T00:00:00", "type": "stock_count", "payload": {"sku": "PVC-GRAN", "qty": 360}}
+{"event_id": "E00006", "ts": "2026-12-01T00:00:00", "type": "stock_count", "payload": {"sku": "PAINT-RED", "qty": 120}}
+{"event_id": "E00007", "ts": "2026-12-01T00:00:00", "type": "stock_count", "payload": {"sku": "PAINT-BLUE", "qty": 120}}
+{"event_id": "E00008", "ts": "2026-12-01T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00009", "ts": "2026-12-01T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00010", "ts": "2026-12-01T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "broken json
+{"event_id": "E00011", "ts": "2026-12-01T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00012", "ts": "2026-12-01T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00013", "ts": "2026-12-01T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00014", "ts": "2026-12-01T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00015", "ts": "2026-12-01T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00016", "ts": "2026-12-01T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00017", "ts": "2026-12-01T09:00:00", "type": "po_created", "payload": {"po_id": "PO-001", "sku": "STEEL-SHEET", "qty": 175, "eta": "2026-12-08"}}
+{"event_id": "E00018", "ts": "2026-12-01T09:00:00", "type": "po_created", "payload": {"po_id": "PO-031", "sku": "PVC-GRAN", "qty": 109, "eta": "2026-12-06"}}
+{"event_id": "E00019", "ts": "2026-12-01T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00020", "ts": "2026-12-01T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00021", "ts": "2026-12-01T10:25:00", "type": "order_created", "payload": {"order_id": "O-101", "customer": "Acme", "lines": [{"sku": "STEEL-SHEET", "qty": 159}, {"sku": "PAINT-BLUE", "qty": 18}], "crd": "2026-12-17"}}
+{"event_id": "E00022", "ts": "2026-12-01T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00023", "ts": "2026-12-01T11:02:00", "type": "order_created", "payload": {"order_id": "O-102", "customer": "Zenith", "lines": [{"sku": "CU-WIRE", "qty": 230}], "crd": "2026-12-10"}}
+{"event_id": "E00024", "ts": "2026-12-01T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00025", "ts": "2026-12-01T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00026", "ts": "2026-12-01T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00027", "ts": "2026-12-01T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00028", "ts": "2026-12-01T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M29", "ts": "2026-12-01T16:00:00", "type": "teleport", "payload": {}}
+{"event_id": "E00029", "ts": "2026-12-01T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00030", "ts": "2026-12-01T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00031", "ts": "2026-12-01T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00032", "ts": "2026-12-01T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M34", "ts": "2026-12-01T20:00:00", "type": "teleport", "payload": {}}
+{"event_id": "E00033", "ts": "2026-12-01T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M36", "ts": "2026-12-01T21:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": "abc"}}
+{"event_id": "E00034", "ts": "2026-12-01T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00035", "ts": "2026-12-01T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00036", "ts": "2026-12-02T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00037", "ts": "2026-12-02T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00038", "ts": "2026-12-02T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00039", "ts": "2026-12-02T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00040", "ts": "2026-12-02T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00041", "ts": "2026-12-02T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00042", "ts": "2026-12-02T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00043", "ts": "2026-12-02T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00044", "ts": "2026-12-02T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00045", "ts": "2026-12-02T08:14:00", "type": "order_created", "payload": {"order_id": "O-104", "customer": "Orion", "lines": [{"sku": "PVC-GRAN", "qty": 122}], "crd": "2026-12-16"}}
+{"event_id": "E00046", "ts": "2026-12-02T08:52:00", "type": "order_created", "payload": {"order_id": "O-103", "customer": "Acme", "lines": [{"sku": "STEEL-SHEET", "qty": 136}, {"sku": "STEEL-ROD", "qty": 87}], "crd": "2026-12-16"}}
+{"event_id": "E00047", "ts": "2026-12-02T09:00:00", "type": "po_created", "payload": {"po_id": "PO-009", "sku": "STEEL-ROD", "qty": 137, "eta": "2026-12-12"}}
+{"event_id": "E00048", "ts": "2026-12-02T09:00:00", "type": "po_created", "payload": {"po_id": "PO-039", "sku": "PAINT-RED", "qty": 44, "eta": "2026-12-06"}}
+{"event_id": "E00049", "ts": "2026-12-02T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00047", "ts": "2026-12-02T09:00:00", "type": "po_created", "payload": {"po_id": "PO-009", "sku": "STEEL-ROD", "qty": 137, "eta": "2026-12-12"}}
+{"event_id": "E00050", "ts": "2026-12-02T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00051", "ts": "2026-12-02T10:34:00", "type": "order_created", "payload": {"order_id": "O-105", "customer": "Zenith", "lines": [{"sku": "PVC-GRAN", "qty": 73}], "crd": "2026-12-11"}}
+{"event_id": "E00052", "ts": "2026-12-02T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00053", "ts": "2026-12-02T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00054", "ts": "2026-12-02T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00055", "ts": "2026-12-02T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00056", "ts": "2026-12-02T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00057", "ts": "2026-12-02T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00058", "ts": "2026-12-02T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00059", "ts": "2026-12-02T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00060", "ts": "2026-12-02T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00061", "ts": "2026-12-02T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00062", "ts": "2026-12-02T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00063", "ts": "2026-12-02T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00064", "ts": "2026-12-02T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00065", "ts": "2026-12-03T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00066", "ts": "2026-12-03T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00067", "ts": "2026-12-03T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00068", "ts": "2026-12-03T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00069", "ts": "2026-12-03T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00070", "ts": "2026-12-03T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00071", "ts": "2026-12-03T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00072", "ts": "2026-12-03T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00073", "ts": "2026-12-03T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00074", "ts": "2026-12-03T09:00:00", "type": "po_created", "payload": {"po_id": "PO-017", "sku": "AL-COIL", "qty": 81, "eta": "2026-12-15"}}
+{"event_id": "E00075", "ts": "2026-12-03T09:00:00", "type": "po_created", "payload": {"po_id": "PO-047", "sku": "PAINT-BLUE", "qty": 51, "eta": "2026-12-07"}}
+{"event_id": "E00076", "ts": "2026-12-03T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00077", "ts": "2026-12-03T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00078", "ts": "2026-12-03T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00079", "ts": "2026-12-03T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00080", "ts": "2026-12-03T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00081", "ts": "2026-12-03T13:06:00", "type": "order_created", "payload": {"order_id": "O-106", "customer": "Nova", "lines": [{"sku": "PAINT-RED", "qty": 32}, {"sku": "STEEL-SHEET", "qty": 134}], "crd": "2026-12-19"}}
+{"event_id": "E00082", "ts": "2026-12-03T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00083", "ts": "2026-12-03T14:49:00", "type": "order_created", "payload": {"order_id": "O-107", "customer": "Nova", "lines": [{"sku": "CU-WIRE", "qty": 271}], "crd": "2026-12-16"}}
+{"event_id": "E00084", "ts": "2026-12-03T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00085", "ts": "2026-12-03T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00086", "ts": "2026-12-03T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00087", "ts": "2026-12-03T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00088", "ts": "2026-12-03T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00089", "ts": "2026-12-03T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00090", "ts": "2026-12-03T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00091", "ts": "2026-12-03T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00092", "ts": "2026-12-03T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00093", "ts": "2026-12-04T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00094", "ts": "2026-12-04T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00095", "ts": "2026-12-04T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00096", "ts": "2026-12-04T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00072", "ts": "2026-12-03T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00097", "ts": "2026-12-04T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00098", "ts": "2026-12-04T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00099", "ts": "2026-12-04T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00100", "ts": "2026-12-04T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00101", "ts": "2026-12-04T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00102", "ts": "2026-12-04T09:00:00", "type": "po_created", "payload": {"po_id": "PO-024", "sku": "CU-WIRE", "qty": 414, "eta": "2026-12-10"}}
+{"event_id": "E00103", "ts": "2026-12-04T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00104", "ts": "2026-12-04T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00105", "ts": "2026-12-04T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00106", "ts": "2026-12-04T11:50:00", "type": "order_created", "payload": {"order_id": "O-108", "customer": "Acme", "lines": [{"sku": "PAINT-RED", "qty": 38}], "crd": "2026-12-16"}}
+{"event_id": "E00107", "ts": "2026-12-04T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00108", "ts": "2026-12-04T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00109", "ts": "2026-12-04T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00110", "ts": "2026-12-04T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00111", "ts": "2026-12-04T15:56:00", "type": "order_created", "payload": {"order_id": "O-109", "customer": "Acme", "lines": [{"sku": "PAINT-RED", "qty": 28}], "crd": "2026-12-13"}}
+{"event_id": "E00112", "ts": "2026-12-04T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00113", "ts": "2026-12-04T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00114", "ts": "2026-12-04T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00115", "ts": "2026-12-04T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00116", "ts": "2026-12-04T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00117", "ts": "2026-12-04T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00118", "ts": "2026-12-04T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00119", "ts": "2026-12-04T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00120", "ts": "2026-12-05T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00121", "ts": "2026-12-05T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00122", "ts": "2026-12-05T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00123", "ts": "2026-12-05T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00124", "ts": "2026-12-05T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00125", "ts": "2026-12-05T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00126", "ts": "2026-12-05T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00127", "ts": "2026-12-05T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00128", "ts": "2026-12-05T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00129", "ts": "2026-12-05T09:00:00", "type": "po_created", "payload": {"po_id": "PO-002", "sku": "STEEL-SHEET", "qty": 149, "eta": "2026-12-12"}}
+{"event_id": "E00130", "ts": "2026-12-05T09:00:00", "type": "po_created", "payload": {"po_id": "PO-032", "sku": "PVC-GRAN", "qty": 148, "eta": "2026-12-10"}}
+{"event_id": "E00131", "ts": "2026-12-05T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00132", "ts": "2026-12-05T09:48:00", "type": "order_created", "payload": {"order_id": "O-111", "customer": "Nova", "lines": [{"sku": "PVC-GRAN", "qty": 76}, {"sku": "AL-COIL", "qty": 51}], "crd": "2026-12-20"}}
+{"event_id": "E00133", "ts": "2026-12-05T09:53:00", "type": "order_created", "payload": {"order_id": "O-112", "customer": "Acme", "lines": [{"sku": "AL-COIL", "qty": 58}], "crd": "2026-12-13"}}
+{"event_id": "E00134", "ts": "2026-12-05T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00135", "ts": "2026-12-05T10:48:00", "type": "order_created", "payload": {"order_id": "O-110", "customer": "Nova", "lines": [{"sku": "STEEL-ROD", "qty": 115}], "crd": "2026-12-13"}}
+{"event_id": "E00136", "ts": "2026-12-05T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00137", "ts": "2026-12-05T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00138", "ts": "2026-12-05T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00115", "ts": "2026-12-04T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00126", "ts": "2026-12-05T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00139", "ts": "2026-12-05T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00140", "ts": "2026-12-05T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00141", "ts": "2026-12-05T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00142", "ts": "2026-12-05T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00134", "ts": "2026-12-05T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00143", "ts": "2026-12-05T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00144", "ts": "2026-12-05T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00145", "ts": "2026-12-05T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00146", "ts": "2026-12-05T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00147", "ts": "2026-12-05T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00148", "ts": "2026-12-05T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00149", "ts": "2026-12-06T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00138", "ts": "2026-12-05T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00150", "ts": "2026-12-06T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00151", "ts": "2026-12-06T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00152", "ts": "2026-12-06T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00153", "ts": "2026-12-06T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00154", "ts": "2026-12-06T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00155", "ts": "2026-12-06T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00156", "ts": "2026-12-06T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00157", "ts": "2026-12-06T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00158", "ts": "2026-12-06T09:00:00", "type": "po_created", "payload": {"po_id": "PO-010", "sku": "STEEL-ROD", "qty": 118, "eta": "2026-12-16"}}
+{"event_id": "E00159", "ts": "2026-12-06T09:00:00", "type": "po_created", "payload": {"po_id": "PO-040", "sku": "PAINT-RED", "qty": 45, "eta": "2026-12-10"}}
+{"event_id": "E00160", "ts": "2026-12-06T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00161", "ts": "2026-12-06T09:31:00", "type": "order_created", "payload": {"order_id": "O-114", "customer": "Zenith", "lines": [{"sku": "STEEL-ROD", "qty": 101}], "crd": "2026-12-17"}}
+{"event_id": "E00162", "ts": "2026-12-06T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 109, "po_id": "PO-031"}}
+{"event_id": "E00163", "ts": "2026-12-06T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 44, "po_id": "PO-039"}}
+{"event_id": "E00164", "ts": "2026-12-06T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00165", "ts": "2026-12-06T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00166", "ts": "2026-12-06T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M176", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 5}}
+{"event_id": "E00167", "ts": "2026-12-06T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00168", "ts": "2026-12-06T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00169", "ts": "2026-12-06T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00170", "ts": "2026-12-06T15:18:00", "type": "order_created", "payload": {"order_id": "O-113", "customer": "Orion", "lines": [{"sku": "CU-WIRE", "qty": 212}, {"sku": "PAINT-RED", "qty": 43}], "crd": "2026-12-16"}}
+{"event_id": "E00171", "ts": "2026-12-06T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00172", "ts": "2026-12-06T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00173", "ts": "2026-12-06T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00174", "ts": "2026-12-06T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00175", "ts": "2026-12-06T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00176", "ts": "2026-12-06T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00177", "ts": "2026-12-06T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00178", "ts": "2026-12-06T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00179", "ts": "2026-12-07T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00180", "ts": "2026-12-07T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00181", "ts": "2026-12-07T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00182", "ts": "2026-12-07T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00183", "ts": "2026-12-07T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00184", "ts": "2026-12-07T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00185", "ts": "2026-12-07T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00186", "ts": "2026-12-07T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00187", "ts": "2026-12-07T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00188", "ts": "2026-12-07T09:00:00", "type": "po_created", "payload": {"po_id": "PO-018", "sku": "AL-COIL", "qty": 76, "eta": "2026-12-19"}}
+{"event_id": "E00189", "ts": "2026-12-07T09:00:00", "type": "po_created", "payload": {"po_id": "PO-048", "sku": "PAINT-BLUE", "qty": 49, "eta": "2026-12-11"}}
+{"event_id": "E00190", "ts": "2026-12-07T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00191", "ts": "2026-12-07T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-BLUE", "qty": 51, "po_id": "PO-047"}}
+{"event_id": "E00192", "ts": "2026-12-07T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M203", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 5}}
+{"event_id": "E00193", "ts": "2026-12-07T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00194", "ts": "2026-12-07T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00195", "ts": "2026-12-07T12:56:00", "type": "order_created", "payload": {"order_id": "O-116", "customer": "Orion", "lines": [{"sku": "PAINT-BLUE", "qty": 28}], "crd": "2026-12-21"}}
+{"event_id": "E00196", "ts": "2026-12-07T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00197", "ts": "2026-12-07T13:43:00", "type": "order_created", "payload": {"order_id": "O-117", "customer": "Zenith", "lines": [{"sku": "STEEL-ROD", "qty": 52}], "crd": "2026-12-17"}}
+{"event_id": "E00198", "ts": "2026-12-07T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00199", "ts": "2026-12-07T14:58:00", "type": "order_created", "payload": {"order_id": "O-115", "customer": "Nova", "lines": [{"sku": "STEEL-SHEET", "qty": 80}], "crd": "2026-12-23"}}
+{"event_id": "E00200", "ts": "2026-12-07T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00201", "ts": "2026-12-07T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00202", "ts": "2026-12-07T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00203", "ts": "2026-12-07T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00204", "ts": "2026-12-07T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00205", "ts": "2026-12-07T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00206", "ts": "2026-12-07T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00207", "ts": "2026-12-07T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00208", "ts": "2026-12-07T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00209", "ts": "2026-12-08T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00210", "ts": "2026-12-08T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00211", "ts": "2026-12-08T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00212", "ts": "2026-12-08T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00213", "ts": "2026-12-08T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00214", "ts": "2026-12-08T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00215", "ts": "2026-12-08T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00216", "ts": "2026-12-08T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00217", "ts": "2026-12-08T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00199", "ts": "2026-12-07T14:58:00", "type": "order_created", "payload": {"order_id": "O-115", "customer": "Nova", "lines": [{"sku": "STEEL-SHEET", "qty": 80}], "crd": "2026-12-23"}}
+{"event_id": "E00218", "ts": "2026-12-08T08:09:00", "type": "order_created", "payload": {"order_id": "O-119", "customer": "Orion", "lines": [{"sku": "PVC-GRAN", "qty": 78}], "crd": "2026-12-18"}}
+{"event_id": "E00219", "ts": "2026-12-08T09:00:00", "type": "po_created", "payload": {"po_id": "PO-025", "sku": "CU-WIRE", "qty": 343, "eta": "2026-12-14"}}
+{"event_id": "E00218", "ts": "2026-12-08T08:09:00", "type": "order_created", "payload": {"order_id": "O-119", "customer": "Orion", "lines": [{"sku": "PVC-GRAN", "qty": 78}], "crd": "2026-12-18"}}
+{"event_id": "E00220", "ts": "2026-12-08T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00221", "ts": "2026-12-08T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 175, "po_id": "PO-001"}}
+{"event_id": "E00222", "ts": "2026-12-08T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00223", "ts": "2026-12-08T11:00:00", "type": "order_created", "payload": {"order_id": "O-118", "customer": "Orion", "lines": [{"sku": "PAINT-BLUE", "qty": 33}], "crd": "2026-12-20"}}
+{"event_id": "E00224", "ts": "2026-12-08T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00225", "ts": "2026-12-08T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00226", "ts": "2026-12-08T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00227", "ts": "2026-12-08T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00228", "ts": "2026-12-08T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00229", "ts": "2026-12-08T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00230", "ts": "2026-12-08T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-102"}}
+{"event_id": "E00231", "ts": "2026-12-08T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00232", "ts": "2026-12-08T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M246", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 5}}
+{"event_id": "E00233", "ts": "2026-12-08T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00234", "ts": "2026-12-08T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00235", "ts": "2026-12-08T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00236", "ts": "2026-12-08T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00237", "ts": "2026-12-08T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00238", "ts": "2026-12-09T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00239", "ts": "2026-12-09T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00240", "ts": "2026-12-09T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00241", "ts": "2026-12-09T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00242", "ts": "2026-12-09T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00243", "ts": "2026-12-09T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00244", "ts": "2026-12-09T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00245", "ts": "2026-12-09T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00246", "ts": "2026-12-09T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00247", "ts": "2026-12-09T09:00:00", "type": "po_created", "payload": {"po_id": "PO-003", "sku": "STEEL-SHEET", "qty": 212, "eta": "2026-12-16"}}
+{"event_id": "E00248", "ts": "2026-12-09T09:00:00", "type": "po_created", "payload": {"po_id": "PO-033", "sku": "PVC-GRAN", "qty": 138, "eta": "2026-12-14"}}
+{"event_id": "E00249", "ts": "2026-12-09T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00250", "ts": "2026-12-09T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00251", "ts": "2026-12-09T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00235", "ts": "2026-12-08T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00252", "ts": "2026-12-09T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00253", "ts": "2026-12-09T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00254", "ts": "2026-12-09T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00255", "ts": "2026-12-09T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00256", "ts": "2026-12-09T15:57:00", "type": "order_created", "payload": {"order_id": "O-120", "customer": "Acme", "lines": [{"sku": "PAINT-BLUE", "qty": 27}, {"sku": "PVC-GRAN", "qty": 81}], "crd": "2026-12-24"}}
+{"event_id": "E00257", "ts": "2026-12-09T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00258", "ts": "2026-12-09T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-105"}}
+{"event_id": "E00259", "ts": "2026-12-09T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00260", "ts": "2026-12-09T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00261", "ts": "2026-12-09T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00262", "ts": "2026-12-09T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00263", "ts": "2026-12-09T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00264", "ts": "2026-12-09T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00265", "ts": "2026-12-09T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00266", "ts": "2026-12-10T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00267", "ts": "2026-12-10T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00268", "ts": "2026-12-10T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00269", "ts": "2026-12-10T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00270", "ts": "2026-12-10T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00271", "ts": "2026-12-10T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00272", "ts": "2026-12-10T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00273", "ts": "2026-12-10T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00274", "ts": "2026-12-10T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00275", "ts": "2026-12-10T08:04:00", "type": "order_created", "payload": {"order_id": "O-123", "customer": "Orion", "lines": [{"sku": "PVC-GRAN", "qty": 79}], "crd": "2026-12-23"}}
+{"event_id": "E00247", "ts": "2026-12-09T09:00:00", "type": "po_created", "payload": {"po_id": "PO-003", "sku": "STEEL-SHEET", "qty": 212, "eta": "2026-12-16"}}
+{"event_id": "E00276", "ts": "2026-12-10T08:06:00", "type": "order_created", "payload": {"order_id": "O-122", "customer": "Acme", "lines": [{"sku": "PVC-GRAN", "qty": 59}], "crd": "2026-12-23"}}
+{"event_id": "E00277", "ts": "2026-12-10T08:12:00", "type": "order_created", "payload": {"order_id": "O-121", "customer": "Acme", "lines": [{"sku": "STEEL-ROD", "qty": 75}], "crd": "2026-12-23"}}
+{"event_id": "E00278", "ts": "2026-12-10T09:00:00", "type": "po_created", "payload": {"po_id": "PO-011", "sku": "STEEL-ROD", "qty": 112, "eta": "2026-12-20"}}
+{"event_id": "E00279", "ts": "2026-12-10T09:00:00", "type": "po_created", "payload": {"po_id": "PO-041", "sku": "PAINT-RED", "qty": 51, "eta": "2026-12-14"}}
+{"event_id": "E00280", "ts": "2026-12-10T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00281", "ts": "2026-12-10T10:00:00", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 414, "po_id": "PO-024"}}
+{"event_id": "E00282", "ts": "2026-12-10T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 148, "po_id": "PO-032"}}
+{"event_id": "E00283", "ts": "2026-12-10T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 45, "po_id": "PO-040"}}
+{"event_id": "E00284", "ts": "2026-12-10T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00285", "ts": "2026-12-10T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00286", "ts": "2026-12-10T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00287", "ts": "2026-12-10T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00288", "ts": "2026-12-10T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00289", "ts": "2026-12-10T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00290", "ts": "2026-12-10T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00291", "ts": "2026-12-10T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00292", "ts": "2026-12-10T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00293", "ts": "2026-12-10T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00294", "ts": "2026-12-10T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00295", "ts": "2026-12-10T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00296", "ts": "2026-12-10T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00280", "ts": "2026-12-10T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00292", "ts": "2026-12-10T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00297", "ts": "2026-12-10T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00298", "ts": "2026-12-11T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00299", "ts": "2026-12-11T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00300", "ts": "2026-12-11T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00301", "ts": "2026-12-11T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00302", "ts": "2026-12-11T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00303", "ts": "2026-12-11T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00304", "ts": "2026-12-11T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00305", "ts": "2026-12-11T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00306", "ts": "2026-12-11T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00307", "ts": "2026-12-11T09:00:00", "type": "po_created", "payload": {"po_id": "PO-019", "sku": "AL-COIL", "qty": 78, "eta": "2026-12-23"}}
+{"event_id": "E00308", "ts": "2026-12-11T09:00:00", "type": "po_created", "payload": {"po_id": "PO-049", "sku": "PAINT-BLUE", "qty": 47, "eta": "2026-12-15"}}
+{"event_id": "E00309", "ts": "2026-12-11T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00310", "ts": "2026-12-11T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-BLUE", "qty": 49, "po_id": "PO-048"}}
+{"event_id": "E00311", "ts": "2026-12-11T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00305", "ts": "2026-12-11T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00312", "ts": "2026-12-11T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00313", "ts": "2026-12-11T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00314", "ts": "2026-12-11T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00315", "ts": "2026-12-11T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00316", "ts": "2026-12-11T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00317", "ts": "2026-12-11T15:07:00", "type": "order_created", "payload": {"order_id": "O-124", "customer": "Nova", "lines": [{"sku": "PAINT-BLUE", "qty": 30}], "crd": "2026-12-26"}}
+{"event_id": "E00318", "ts": "2026-12-11T15:19:00", "type": "order_created", "payload": {"order_id": "O-125", "customer": "Orion", "lines": [{"sku": "STEEL-ROD", "qty": 48}], "crd": "2026-12-23"}}
+{"event_id": "E00319", "ts": "2026-12-11T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00320", "ts": "2026-12-11T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-109"}}
+{"event_id": "E00321", "ts": "2026-12-11T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-110"}}
+{"event_id": "E00322", "ts": "2026-12-11T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-112"}}
+{"event_id": "E00323", "ts": "2026-12-11T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00324", "ts": "2026-12-11T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00325", "ts": "2026-12-11T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00326", "ts": "2026-12-11T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00327", "ts": "2026-12-11T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00328", "ts": "2026-12-11T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00329", "ts": "2026-12-11T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00330", "ts": "2026-12-12T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00331", "ts": "2026-12-12T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00332", "ts": "2026-12-12T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00333", "ts": "2026-12-12T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00334", "ts": "2026-12-12T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00335", "ts": "2026-12-12T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00336", "ts": "2026-12-12T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00337", "ts": "2026-12-12T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00338", "ts": "2026-12-12T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M358", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 5}}
+{"event_id": "E00339", "ts": "2026-12-12T08:48:00", "type": "order_created", "payload": {"order_id": "O-127", "customer": "Orion", "lines": [{"sku": "AL-COIL", "qty": 82}, {"sku": "PAINT-RED", "qty": 36}], "crd": "2026-12-28"}}
+{"event_id": "E00340", "ts": "2026-12-12T09:00:00", "type": "po_created", "payload": {"po_id": "PO-026", "sku": "CU-WIRE", "qty": 375, "eta": "2026-12-18"}}
+{"event_id": "E00341", "ts": "2026-12-12T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00342", "ts": "2026-12-12T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 149, "po_id": "PO-002"}}
+{"event_id": "E00343", "ts": "2026-12-12T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-ROD", "qty": 137, "po_id": "PO-009"}}
+{"event_id": "E00344", "ts": "2026-12-12T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00345", "ts": "2026-12-12T10:33:00", "type": "order_created", "payload": {"order_id": "O-126", "customer": "Orion", "lines": [{"sku": "STEEL-ROD", "qty": 116}], "crd": "2026-12-22"}}
+{"event_id": "E00346", "ts": "2026-12-12T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00347", "ts": "2026-12-12T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00348", "ts": "2026-12-12T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00349", "ts": "2026-12-12T13:58:00", "type": "order_created", "payload": {"order_id": "O-128", "customer": "Orion", "lines": [{"sku": "AL-COIL", "qty": 76}], "crd": "2026-12-23"}}
+{"event_id": "E00350", "ts": "2026-12-12T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00351", "ts": "2026-12-12T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00352", "ts": "2026-12-12T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00353", "ts": "2026-12-12T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00354", "ts": "2026-12-12T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00355", "ts": "2026-12-12T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00356", "ts": "2026-12-12T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00357", "ts": "2026-12-12T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00358", "ts": "2026-12-12T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00359", "ts": "2026-12-12T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00334", "ts": "2026-12-12T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00342", "ts": "2026-12-12T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 149, "po_id": "PO-002"}}
+{"event_id": "E00360", "ts": "2026-12-13T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00361", "ts": "2026-12-13T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00345", "ts": "2026-12-12T10:33:00", "type": "order_created", "payload": {"order_id": "O-126", "customer": "Orion", "lines": [{"sku": "STEEL-ROD", "qty": 116}], "crd": "2026-12-22"}}
+{"event_id": "E00362", "ts": "2026-12-13T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00363", "ts": "2026-12-13T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00364", "ts": "2026-12-13T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00365", "ts": "2026-12-13T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00366", "ts": "2026-12-13T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00367", "ts": "2026-12-13T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00368", "ts": "2026-12-13T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00369", "ts": "2026-12-13T09:00:00", "type": "po_created", "payload": {"po_id": "PO-004", "sku": "STEEL-SHEET", "qty": 190, "eta": "2026-12-20"}}
+{"event_id": "E00370", "ts": "2026-12-13T09:00:00", "type": "po_created", "payload": {"po_id": "PO-034", "sku": "PVC-GRAN", "qty": 118, "eta": "2026-12-18"}}
+{"event_id": "E00371", "ts": "2026-12-13T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00372", "ts": "2026-12-13T10:00:00", "type": "order_created", "payload": {"order_id": "O-SPIKE", "customer": "Orion", "lines": [{"sku": "PAINT-RED", "qty": 150}], "crd": "2026-12-24"}}
+{"event_id": "E00373", "ts": "2026-12-13T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00374", "ts": "2026-12-13T11:00:00", "type": "po_eta_update", "payload": {"po_id": "PO-003", "eta": "2026-12-22"}}
+{"event_id": "E00375", "ts": "2026-12-13T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00374", "ts": "2026-12-13T11:00:00", "type": "po_eta_update", "payload": {"po_id": "PO-003", "eta": "2026-12-22"}}
+{"event_id": "E00376", "ts": "2026-12-13T11:52:00", "type": "order_created", "payload": {"order_id": "O-129", "customer": "Zenith", "lines": [{"sku": "PAINT-RED", "qty": 39}], "crd": "2026-12-29"}}
+{"event_id": "E00377", "ts": "2026-12-13T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00378", "ts": "2026-12-13T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00379", "ts": "2026-12-13T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00380", "ts": "2026-12-13T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00381", "ts": "2026-12-13T15:22:00", "type": "order_created", "payload": {"order_id": "O-130", "customer": "Zenith", "lines": [{"sku": "STEEL-SHEET", "qty": 155}, {"sku": "PAINT-BLUE", "qty": 29}], "crd": "2026-12-26"}}
+{"event_id": "E00382", "ts": "2026-12-13T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00383", "ts": "2026-12-13T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00379", "ts": "2026-12-13T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00384", "ts": "2026-12-13T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00385", "ts": "2026-12-13T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00386", "ts": "2026-12-13T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00387", "ts": "2026-12-13T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00388", "ts": "2026-12-13T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00389", "ts": "2026-12-13T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00390", "ts": "2026-12-14T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00391", "ts": "2026-12-14T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00392", "ts": "2026-12-14T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00393", "ts": "2026-12-14T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00394", "ts": "2026-12-14T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00395", "ts": "2026-12-14T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00396", "ts": "2026-12-14T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00397", "ts": "2026-12-14T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00398", "ts": "2026-12-14T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00399", "ts": "2026-12-14T09:00:00", "type": "po_created", "payload": {"po_id": "PO-012", "sku": "STEEL-ROD", "qty": 123, "eta": "2026-12-24"}}
+{"event_id": "E00400", "ts": "2026-12-14T09:00:00", "type": "po_created", "payload": {"po_id": "PO-042", "sku": "PAINT-RED", "qty": 43, "eta": "2026-12-18"}}
+{"event_id": "E00401", "ts": "2026-12-14T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00402", "ts": "2026-12-14T10:00:00", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 343, "po_id": "PO-025"}}
+{"event_id": "E00403", "ts": "2026-12-14T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 138, "po_id": "PO-033"}}
+{"event_id": "E00404", "ts": "2026-12-14T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 51, "po_id": "PO-041"}}
+{"event_id": "E00405", "ts": "2026-12-14T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00406", "ts": "2026-12-14T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00407", "ts": "2026-12-14T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00408", "ts": "2026-12-14T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00409", "ts": "2026-12-14T13:13:00", "type": "order_created", "payload": {"order_id": "O-132", "customer": "Acme", "lines": [{"sku": "PVC-GRAN", "qty": 134}], "crd": "2026-12-29"}}
+{"event_id": "E00410", "ts": "2026-12-14T13:23:00", "type": "order_created", "payload": {"order_id": "O-131", "customer": "Nova", "lines": [{"sku": "STEEL-ROD", "qty": 48}], "crd": "2026-12-25"}}
+{"event_id": "E00411", "ts": "2026-12-14T13:51:00", "type": "order_created", "payload": {"order_id": "O-133", "customer": "Zenith", "lines": [{"sku": "STEEL-SHEET", "qty": 74}, {"sku": "PAINT-RED", "qty": 27}], "crd": "2026-12-29"}}
+{"event_id": "E00412", "ts": "2026-12-14T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00413", "ts": "2026-12-14T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00414", "ts": "2026-12-14T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00415", "ts": "2026-12-14T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-103"}}
+{"event_id": "E00416", "ts": "2026-12-14T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-104"}}
+{"event_id": "E00417", "ts": "2026-12-14T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-107"}}
+{"event_id": "E00418", "ts": "2026-12-14T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-108"}}
+{"event_id": "E00419", "ts": "2026-12-14T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-113"}}
+{"event_id": "E00420", "ts": "2026-12-14T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00403", "ts": "2026-12-14T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 138, "po_id": "PO-033"}}
+{"event_id": "E00408", "ts": "2026-12-14T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00421", "ts": "2026-12-14T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00422", "ts": "2026-12-14T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00423", "ts": "2026-12-14T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00424", "ts": "2026-12-14T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00425", "ts": "2026-12-14T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00426", "ts": "2026-12-14T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00427", "ts": "2026-12-15T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00428", "ts": "2026-12-15T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00429", "ts": "2026-12-15T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00430", "ts": "2026-12-15T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00431", "ts": "2026-12-15T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00432", "ts": "2026-12-15T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00433", "ts": "2026-12-15T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00434", "ts": "2026-12-15T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00435", "ts": "2026-12-15T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00436", "ts": "2026-12-15T09:00:00", "type": "po_created", "payload": {"po_id": "PO-020", "sku": "AL-COIL", "qty": 74, "eta": "2026-12-27"}}
+{"event_id": "E00437", "ts": "2026-12-15T09:00:00", "type": "po_created", "payload": {"po_id": "PO-050", "sku": "PAINT-BLUE", "qty": 43, "eta": "2026-12-19"}}
+{"event_id": "E00438", "ts": "2026-12-15T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00439", "ts": "2026-12-15T10:00:00", "type": "receipt", "payload": {"sku": "AL-COIL", "qty": 81, "po_id": "PO-017"}}
+{"event_id": "E00440", "ts": "2026-12-15T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-BLUE", "qty": 47, "po_id": "PO-049"}}
+{"event_id": "E00441", "ts": "2026-12-15T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00442", "ts": "2026-12-15T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00443", "ts": "2026-12-15T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00444", "ts": "2026-12-15T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00445", "ts": "2026-12-15T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00446", "ts": "2026-12-15T14:47:00", "type": "order_created", "payload": {"order_id": "O-135", "customer": "Zenith", "lines": [{"sku": "PAINT-RED", "qty": 20}], "crd": "2026-12-23"}}
+{"event_id": "E00447", "ts": "2026-12-15T14:50:00", "type": "order_created", "payload": {"order_id": "O-134", "customer": "Nova", "lines": [{"sku": "AL-COIL", "qty": 78}, {"sku": "STEEL-SHEET", "qty": 177}], "crd": "2026-12-30"}}
+{"event_id": "E00448", "ts": "2026-12-15T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00449", "ts": "2026-12-15T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00450", "ts": "2026-12-15T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-101"}}
+{"event_id": "broken json
+{"event_id": "E00451", "ts": "2026-12-15T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-114"}}
+{"event_id": "E00452", "ts": "2026-12-15T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-117"}}
+{"event_id": "E00453", "ts": "2026-12-15T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00454", "ts": "2026-12-15T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00455", "ts": "2026-12-15T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00456", "ts": "2026-12-15T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00457", "ts": "2026-12-15T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00458", "ts": "2026-12-15T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00459", "ts": "2026-12-15T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00460", "ts": "2026-12-16T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00461", "ts": "2026-12-16T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00462", "ts": "2026-12-16T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00463", "ts": "2026-12-16T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00464", "ts": "2026-12-16T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00465", "ts": "2026-12-16T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00466", "ts": "2026-12-16T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00467", "ts": "2026-12-16T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00468", "ts": "2026-12-16T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00469", "ts": "2026-12-16T09:00:00", "type": "po_created", "payload": {"po_id": "PO-027", "sku": "CU-WIRE", "qty": 327, "eta": "2026-12-22"}}
+{"event_id": "E00470", "ts": "2026-12-16T09:00:00", "type": "stock_count", "payload": {"sku": "CU-WIRE", "qty": 418}}
+{"event_id": "E00471", "ts": "2026-12-16T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00472", "ts": "2026-12-16T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-ROD", "qty": 118, "po_id": "PO-010"}}
+{"event_id": "E00473", "ts": "2026-12-16T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00474", "ts": "2026-12-16T10:01:00", "type": "order_created", "payload": {"order_id": "O-137", "customer": "Acme", "lines": [{"sku": "PAINT-BLUE", "qty": 44}], "crd": "2027-01-01"}}
+{"event_id": "E00475", "ts": "2026-12-16T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00476", "ts": "2026-12-16T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00477", "ts": "2026-12-16T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00478", "ts": "2026-12-16T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00479", "ts": "2026-12-16T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00480", "ts": "2026-12-16T15:51:00", "type": "order_created", "payload": {"order_id": "O-136", "customer": "Orion", "lines": [{"sku": "STEEL-ROD", "qty": 106}, {"sku": "PVC-GRAN", "qty": 133}], "crd": "2026-12-26"}}
+{"event_id": "E00481", "ts": "2026-12-16T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00482", "ts": "2026-12-16T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-119"}}
+{"event_id": "E00483", "ts": "2026-12-16T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00484", "ts": "2026-12-16T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "broken json
+{"event_id": "E00485", "ts": "2026-12-16T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00486", "ts": "2026-12-16T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00487", "ts": "2026-12-16T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00488", "ts": "2026-12-16T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00489", "ts": "2026-12-16T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00472", "ts": "2026-12-16T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-ROD", "qty": 118, "po_id": "PO-010"}}
+{"event_id": "E00490", "ts": "2026-12-17T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00491", "ts": "2026-12-17T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00492", "ts": "2026-12-17T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00493", "ts": "2026-12-17T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00494", "ts": "2026-12-17T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00495", "ts": "2026-12-17T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00496", "ts": "2026-12-17T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00497", "ts": "2026-12-17T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00498", "ts": "2026-12-17T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00499", "ts": "2026-12-17T09:00:00", "type": "po_created", "payload": {"po_id": "PO-005", "sku": "STEEL-SHEET", "qty": 202, "eta": "2026-12-24"}}
+{"event_id": "E00500", "ts": "2026-12-17T09:00:00", "type": "po_created", "payload": {"po_id": "PO-035", "sku": "PVC-GRAN", "qty": 134, "eta": "2026-12-22"}}
+{"event_id": "E00501", "ts": "2026-12-17T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00477", "ts": "2026-12-16T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00502", "ts": "2026-12-17T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00503", "ts": "2026-12-17T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00504", "ts": "2026-12-17T11:18:00", "type": "order_created", "payload": {"order_id": "O-139", "customer": "Zenith", "lines": [{"sku": "STEEL-ROD", "qty": 66}, {"sku": "PVC-GRAN", "qty": 94}], "crd": "2026-12-25"}}
+{"event_id": "E00505", "ts": "2026-12-17T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00506", "ts": "2026-12-17T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00507", "ts": "2026-12-17T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00508", "ts": "2026-12-17T14:55:00", "type": "order_created", "payload": {"order_id": "O-138", "customer": "Acme", "lines": [{"sku": "PAINT-BLUE", "qty": 41}], "crd": "2026-12-29"}}
+{"event_id": "E00509", "ts": "2026-12-17T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00510", "ts": "2026-12-17T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00511", "ts": "2026-12-17T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-106"}}
+{"event_id": "E00512", "ts": "2026-12-17T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00513", "ts": "2026-12-17T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00514", "ts": "2026-12-17T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00515", "ts": "2026-12-17T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00516", "ts": "2026-12-17T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00517", "ts": "2026-12-17T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00518", "ts": "2026-12-17T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00519", "ts": "2026-12-18T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00520", "ts": "2026-12-18T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00521", "ts": "2026-12-18T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00522", "ts": "2026-12-18T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00523", "ts": "2026-12-18T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00524", "ts": "2026-12-18T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00525", "ts": "2026-12-18T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00526", "ts": "2026-12-18T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00527", "ts": "2026-12-18T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00528", "ts": "2026-12-18T09:00:00", "type": "po_created", "payload": {"po_id": "PO-013", "sku": "STEEL-ROD", "qty": 140, "eta": "2026-12-28"}}
+{"event_id": "E00529", "ts": "2026-12-18T09:00:00", "type": "po_created", "payload": {"po_id": "PO-043", "sku": "PAINT-RED", "qty": 45, "eta": "2026-12-22"}}
+{"event_id": "E00530", "ts": "2026-12-18T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00531", "ts": "2026-12-18T10:00:00", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 375, "po_id": "PO-026"}}
+{"event_id": "E00532", "ts": "2026-12-18T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 118, "po_id": "PO-034"}}
+{"event_id": "E00533", "ts": "2026-12-18T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 43, "po_id": "PO-042"}}
+{"event_id": "E00534", "ts": "2026-12-18T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00535", "ts": "2026-12-18T10:33:00", "type": "order_created", "payload": {"order_id": "O-141", "customer": "Zenith", "lines": [{"sku": "STEEL-SHEET", "qty": 153}, {"sku": "CU-WIRE", "qty": 277}], "crd": "2026-12-28"}}
+{"event_id": "E00536", "ts": "2026-12-18T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00537", "ts": "2026-12-18T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00538", "ts": "2026-12-18T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00539", "ts": "2026-12-18T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00540", "ts": "2026-12-18T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00541", "ts": "2026-12-18T15:42:00", "type": "order_created", "payload": {"order_id": "O-140", "customer": "Zenith", "lines": [{"sku": "PAINT-BLUE", "qty": 28}, {"sku": "PVC-GRAN", "qty": 128}], "crd": "2027-01-03"}}
+{"event_id": "E00542", "ts": "2026-12-18T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00543", "ts": "2026-12-18T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-111"}}
+{"event_id": "E00544", "ts": "2026-12-18T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-118"}}
+{"event_id": "E00545", "ts": "2026-12-18T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00546", "ts": "2026-12-18T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00547", "ts": "2026-12-18T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00548", "ts": "2026-12-18T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00549", "ts": "2026-12-18T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00550", "ts": "2026-12-18T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00551", "ts": "2026-12-18T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00552", "ts": "2026-12-19T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00553", "ts": "2026-12-19T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00554", "ts": "2026-12-19T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00555", "ts": "2026-12-19T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00556", "ts": "2026-12-19T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00557", "ts": "2026-12-19T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00558", "ts": "2026-12-19T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00559", "ts": "2026-12-19T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00560", "ts": "2026-12-19T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00561", "ts": "2026-12-19T08:15:00", "type": "order_created", "payload": {"order_id": "O-143", "customer": "Acme", "lines": [{"sku": "AL-COIL", "qty": 33}], "crd": "2027-01-04"}}
+{"event_id": "E00562", "ts": "2026-12-19T09:00:00", "type": "po_created", "payload": {"po_id": "PO-021", "sku": "AL-COIL", "qty": 79, "eta": "2026-12-31"}}
+{"event_id": "E00563", "ts": "2026-12-19T09:00:00", "type": "po_created", "payload": {"po_id": "PO-051", "sku": "PAINT-BLUE", "qty": 42, "eta": "2026-12-23"}}
+{"event_id": "E00564", "ts": "2026-12-19T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00565", "ts": "2026-12-19T10:00:00", "type": "receipt", "payload": {"sku": "AL-COIL", "qty": 76, "po_id": "PO-018"}}
+{"event_id": "E00566", "ts": "2026-12-19T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-BLUE", "qty": 43, "po_id": "PO-050"}}
+{"event_id": "E00567", "ts": "2026-12-19T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00568", "ts": "2026-12-19T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00569", "ts": "2026-12-19T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00570", "ts": "2026-12-19T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00571", "ts": "2026-12-19T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00572", "ts": "2026-12-19T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00573", "ts": "2026-12-19T15:39:00", "type": "order_created", "payload": {"order_id": "O-142", "customer": "Nova", "lines": [{"sku": "STEEL-SHEET", "qty": 67}, {"sku": "PVC-GRAN", "qty": 106}], "crd": "2026-12-28"}}
+{"event_id": "E00574", "ts": "2026-12-19T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00575", "ts": "2026-12-19T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-116"}}
+{"event_id": "E00576", "ts": "2026-12-19T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00577", "ts": "2026-12-19T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00578", "ts": "2026-12-19T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00579", "ts": "2026-12-19T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00580", "ts": "2026-12-19T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00581", "ts": "2026-12-19T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00582", "ts": "2026-12-19T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00583", "ts": "2026-12-20T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00584", "ts": "2026-12-20T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00585", "ts": "2026-12-20T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00586", "ts": "2026-12-20T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00587", "ts": "2026-12-20T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00588", "ts": "2026-12-20T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00567", "ts": "2026-12-19T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00578", "ts": "2026-12-19T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00589", "ts": "2026-12-20T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00590", "ts": "2026-12-20T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00591", "ts": "2026-12-20T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00592", "ts": "2026-12-20T08:48:00", "type": "order_created", "payload": {"order_id": "O-144", "customer": "Zenith", "lines": [{"sku": "CU-WIRE", "qty": 206}], "crd": "2027-01-01"}}
+{"event_id": "E00593", "ts": "2026-12-20T09:00:00", "type": "po_created", "payload": {"po_id": "PO-028", "sku": "CU-WIRE", "qty": 352, "eta": "2026-12-26"}}
+{"event_id": "E00594", "ts": "2026-12-20T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00595", "ts": "2026-12-20T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 190, "po_id": "PO-004"}}
+{"event_id": "E00596", "ts": "2026-12-20T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-ROD", "qty": 112, "po_id": "PO-011"}}
+{"event_id": "E00597", "ts": "2026-12-20T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00598", "ts": "2026-12-20T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00599", "ts": "2026-12-20T11:53:00", "type": "order_created", "payload": {"order_id": "O-146", "customer": "Nova", "lines": [{"sku": "STEEL-ROD", "qty": 73}], "crd": "2027-01-04"}}
+{"event_id": "E00600", "ts": "2026-12-20T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00601", "ts": "2026-12-20T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00602", "ts": "2026-12-20T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00603", "ts": "2026-12-20T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00604", "ts": "2026-12-20T15:32:00", "type": "order_created", "payload": {"order_id": "O-145", "customer": "Orion", "lines": [{"sku": "PAINT-BLUE", "qty": 30}, {"sku": "CU-WIRE", "qty": 187}], "crd": "2027-01-05"}}
+{"event_id": "E00605", "ts": "2026-12-20T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00606", "ts": "2026-12-20T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-126"}}
+{"event_id": "E00607", "ts": "2026-12-20T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00587", "ts": "2026-12-20T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00608", "ts": "2026-12-20T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00609", "ts": "2026-12-20T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00610", "ts": "2026-12-20T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00611", "ts": "2026-12-20T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00612", "ts": "2026-12-20T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00613", "ts": "2026-12-20T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00590", "ts": "2026-12-20T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00614", "ts": "2026-12-21T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00615", "ts": "2026-12-21T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M651", "ts": "2026-12-21T01:00:00", "type": "teleport", "payload": {}}
+{"event_id": "E00616", "ts": "2026-12-21T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00617", "ts": "2026-12-21T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00618", "ts": "2026-12-21T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00619", "ts": "2026-12-21T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00620", "ts": "2026-12-21T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00621", "ts": "2026-12-21T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00622", "ts": "2026-12-21T14:00:00", "type": "order_created", "payload": {"order_id": "O-147", "customer": "Orion", "lines": [{"sku": "CU-WIRE", "qty": 143}], "crd": "2026-12-30"}}
+{"event_id": "E00623", "ts": "2026-12-21T14:00:00", "type": "order_created", "payload": {"order_id": "O-148", "customer": "Nova", "lines": [{"sku": "PAINT-RED", "qty": 19}, {"sku": "AL-COIL", "qty": 83}], "crd": "2027-01-01"}}
+{"event_id": "E00624", "ts": "2026-12-21T14:00:00", "type": "po_created", "payload": {"po_id": "PO-006", "sku": "STEEL-SHEET", "qty": 150, "eta": "2026-12-28"}}
+{"event_id": "E00625", "ts": "2026-12-21T14:00:00", "type": "po_created", "payload": {"po_id": "PO-036", "sku": "PVC-GRAN", "qty": 158, "eta": "2026-12-26"}}
+{"event_id": "E00626", "ts": "2026-12-21T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00627", "ts": "2026-12-21T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00628", "ts": "2026-12-21T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00629", "ts": "2026-12-21T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-115"}}
+{"event_id": "E00630", "ts": "2026-12-21T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-121"}}
+{"event_id": "E00621", "ts": "2026-12-21T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00631", "ts": "2026-12-21T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-122"}}
+{"event_id": "E00632", "ts": "2026-12-21T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-123"}}
+{"event_id": "E00633", "ts": "2026-12-21T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-125"}}
+{"event_id": "E00634", "ts": "2026-12-21T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-128"}}
+{"event_id": "E00635", "ts": "2026-12-21T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-135"}}
+{"event_id": "broken json
+{"event_id": "E00636", "ts": "2026-12-21T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00637", "ts": "2026-12-21T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00638", "ts": "2026-12-21T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00639", "ts": "2026-12-21T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00640", "ts": "2026-12-21T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00641", "ts": "2026-12-21T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00642", "ts": "2026-12-21T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00643", "ts": "2026-12-22T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00644", "ts": "2026-12-22T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00645", "ts": "2026-12-22T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00646", "ts": "2026-12-22T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00647", "ts": "2026-12-22T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00648", "ts": "2026-12-22T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00649", "ts": "2026-12-22T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00650", "ts": "2026-12-22T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00651", "ts": "2026-12-22T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00652", "ts": "2026-12-22T09:00:00", "type": "po_created", "payload": {"po_id": "PO-014", "sku": "STEEL-ROD", "qty": 109, "eta": "2027-01-01"}}
+{"event_id": "E00653", "ts": "2026-12-22T09:00:00", "type": "po_created", "payload": {"po_id": "PO-044", "sku": "PAINT-RED", "qty": 48, "eta": "2026-12-26"}}
+{"event_id": "E00651", "ts": "2026-12-22T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00654", "ts": "2026-12-22T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00655", "ts": "2026-12-22T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 212, "po_id": "PO-003"}}
+{"event_id": "E00656", "ts": "2026-12-22T10:00:00", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 327, "po_id": "PO-027"}}
+{"event_id": "E00657", "ts": "2026-12-22T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 134, "po_id": "PO-035"}}
+{"event_id": "E00658", "ts": "2026-12-22T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 45, "po_id": "PO-043"}}
+{"event_id": "E00659", "ts": "2026-12-22T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00660", "ts": "2026-12-22T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00661", "ts": "2026-12-22T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00662", "ts": "2026-12-22T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00663", "ts": "2026-12-22T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00664", "ts": "2026-12-22T14:56:00", "type": "order_created", "payload": {"order_id": "O-149", "customer": "Zenith", "lines": [{"sku": "STEEL-ROD", "qty": 119}], "crd": "2027-01-01"}}
+{"event_id": "E00665", "ts": "2026-12-22T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00666", "ts": "2026-12-22T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00667", "ts": "2026-12-22T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-120"}}
+{"event_id": "E00668", "ts": "2026-12-22T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-SPIKE"}}
+{"event_id": "E00669", "ts": "2026-12-22T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00670", "ts": "2026-12-22T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00671", "ts": "2026-12-22T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00672", "ts": "2026-12-22T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00660", "ts": "2026-12-22T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00673", "ts": "2026-12-22T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00674", "ts": "2026-12-22T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00675", "ts": "2026-12-22T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00676", "ts": "2026-12-23T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00677", "ts": "2026-12-23T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00678", "ts": "2026-12-23T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00679", "ts": "2026-12-23T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00680", "ts": "2026-12-23T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00681", "ts": "2026-12-23T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00682", "ts": "2026-12-23T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00683", "ts": "2026-12-23T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00684", "ts": "2026-12-23T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M725", "ts": "2026-12-23T08:00:00", "type": "teleport", "payload": {}}
+{"event_id": "E00685", "ts": "2026-12-23T08:21:00", "type": "order_created", "payload": {"order_id": "O-151", "customer": "Orion", "lines": [{"sku": "CU-WIRE", "qty": 301}, {"sku": "PAINT-BLUE", "qty": 27}], "crd": "2027-01-08"}}
+{"event_id": "E00686", "ts": "2026-12-23T09:00:00", "type": "po_created", "payload": {"po_id": "PO-022", "sku": "AL-COIL", "qty": 83, "eta": "2027-01-04"}}
+{"event_id": "E00687", "ts": "2026-12-23T09:00:00", "type": "po_created", "payload": {"po_id": "PO-052", "sku": "PAINT-BLUE", "qty": 37, "eta": "2026-12-27"}}
+{"event_id": "E00688", "ts": "2026-12-23T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00689", "ts": "2026-12-23T09:07:00", "type": "order_created", "payload": {"order_id": "O-152", "customer": "Orion", "lines": [{"sku": "STEEL-SHEET", "qty": 70}], "crd": "2026-12-31"}}
+{"event_id": "E00690", "ts": "2026-12-23T10:00:00", "type": "receipt", "payload": {"sku": "AL-COIL", "qty": 78, "po_id": "PO-019"}}
+{"event_id": "E00691", "ts": "2026-12-23T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-BLUE", "qty": 42, "po_id": "PO-051"}}
+{"event_id": "E00692", "ts": "2026-12-23T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00693", "ts": "2026-12-23T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00694", "ts": "2026-12-23T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00695", "ts": "2026-12-23T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00696", "ts": "2026-12-23T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00697", "ts": "2026-12-23T14:21:00", "type": "order_created", "payload": {"order_id": "O-150", "customer": "Acme", "lines": [{"sku": "STEEL-ROD", "qty": 69}], "crd": "2027-01-05"}}
+{"event_id": "E00698", "ts": "2026-12-23T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00699", "ts": "2026-12-23T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00700", "ts": "2026-12-23T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-131"}}
+{"event_id": "E00701", "ts": "2026-12-23T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00702", "ts": "2026-12-23T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00703", "ts": "2026-12-23T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00704", "ts": "2026-12-23T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00705", "ts": "2026-12-23T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00706", "ts": "2026-12-23T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00707", "ts": "2026-12-23T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00708", "ts": "2026-12-24T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00709", "ts": "2026-12-24T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00710", "ts": "2026-12-24T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00711", "ts": "2026-12-24T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00712", "ts": "2026-12-24T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00713", "ts": "2026-12-24T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00714", "ts": "2026-12-24T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00715", "ts": "2026-12-24T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00716", "ts": "2026-12-24T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00717", "ts": "2026-12-24T09:00:00", "type": "po_created", "payload": {"po_id": "PO-029", "sku": "CU-WIRE", "qty": 303, "eta": "2026-12-30"}}
+{"event_id": "E00718", "ts": "2026-12-24T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00719", "ts": "2026-12-24T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 202, "po_id": "PO-005"}}
+{"event_id": "E00720", "ts": "2026-12-24T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-ROD", "qty": 123, "po_id": "PO-012"}}
+{"event_id": "E00721", "ts": "2026-12-24T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00722", "ts": "2026-12-24T10:34:00", "type": "order_created", "payload": {"order_id": "O-154", "customer": "Acme", "lines": [{"sku": "PVC-GRAN", "qty": 108}, {"sku": "CU-WIRE", "qty": 147}], "crd": "2027-01-03"}}
+{"event_id": "E00723", "ts": "2026-12-24T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00724", "ts": "2026-12-24T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00725", "ts": "2026-12-24T12:48:00", "type": "order_created", "payload": {"order_id": "O-153", "customer": "Orion", "lines": [{"sku": "PAINT-BLUE", "qty": 28}], "crd": "2027-01-07"}}
+{"event_id": "E00726", "ts": "2026-12-24T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "broken json
+{"event_id": "E00727", "ts": "2026-12-24T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00728", "ts": "2026-12-24T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00729", "ts": "2026-12-24T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00730", "ts": "2026-12-24T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-139"}}
+{"event_id": "E00731", "ts": "2026-12-24T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-124"}}
+{"event_id": "E00732", "ts": "2026-12-24T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-130"}}
+{"event_id": "E00733", "ts": "2026-12-24T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00734", "ts": "2026-12-24T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00735", "ts": "2026-12-24T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00736", "ts": "2026-12-24T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00737", "ts": "2026-12-24T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00738", "ts": "2026-12-24T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00739", "ts": "2026-12-24T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00740", "ts": "2026-12-25T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00741", "ts": "2026-12-25T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00742", "ts": "2026-12-25T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00743", "ts": "2026-12-25T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00744", "ts": "2026-12-25T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00745", "ts": "2026-12-25T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00746", "ts": "2026-12-25T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00747", "ts": "2026-12-25T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00748", "ts": "2026-12-25T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00749", "ts": "2026-12-25T09:00:00", "type": "po_created", "payload": {"po_id": "PO-007", "sku": "STEEL-SHEET", "qty": 206, "eta": "2027-01-01"}}
+{"event_id": "M792", "ts": "2026-12-25T09:00:00", "type": "teleport", "payload": {}}
+{"event_id": "E00750", "ts": "2026-12-25T09:00:00", "type": "po_created", "payload": {"po_id": "PO-037", "sku": "PVC-GRAN", "qty": 114, "eta": "2026-12-30"}}
+{"event_id": "E00751", "ts": "2026-12-25T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "BAD0", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "BAD1", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "BAD2", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "BAD3", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "BAD4", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "BAD5", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "BAD6", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "BAD7", "ts": "not-a-time", "type": "receipt"}
+{"event_id": "E00752", "ts": "2026-12-25T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00753", "ts": "2026-12-25T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00754", "ts": "2026-12-25T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00755", "ts": "2026-12-25T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00756", "ts": "2026-12-25T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00757", "ts": "2026-12-25T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00758", "ts": "2026-12-25T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00759", "ts": "2026-12-25T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00760", "ts": "2026-12-25T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00761", "ts": "2026-12-25T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "broken json
+{"event_id": "E00762", "ts": "2026-12-25T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00763", "ts": "2026-12-25T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00764", "ts": "2026-12-25T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00765", "ts": "2026-12-25T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00766", "ts": "2026-12-26T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00767", "ts": "2026-12-26T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00768", "ts": "2026-12-26T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00769", "ts": "2026-12-26T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00770", "ts": "2026-12-26T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00771", "ts": "2026-12-26T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00772", "ts": "2026-12-26T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00773", "ts": "2026-12-26T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00774", "ts": "2026-12-26T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00775", "ts": "2026-12-26T09:00:00", "type": "po_created", "payload": {"po_id": "PO-015", "sku": "STEEL-ROD", "qty": 102, "eta": "2027-01-05"}}
+{"event_id": "E00776", "ts": "2026-12-26T09:00:00", "type": "po_created", "payload": {"po_id": "PO-045", "sku": "PAINT-RED", "qty": 54, "eta": "2026-12-30"}}
+{"event_id": "E00777", "ts": "2026-12-26T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00773", "ts": "2026-12-26T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00778", "ts": "2026-12-26T10:00:00", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 352, "po_id": "PO-028"}}
+{"event_id": "E00779", "ts": "2026-12-26T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 158, "po_id": "PO-036"}}
+{"event_id": "E00780", "ts": "2026-12-26T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 48, "po_id": "PO-044"}}
+{"event_id": "E00781", "ts": "2026-12-26T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00782", "ts": "2026-12-26T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00783", "ts": "2026-12-26T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00784", "ts": "2026-12-26T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00785", "ts": "2026-12-26T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00786", "ts": "2026-12-26T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00787", "ts": "2026-12-26T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00788", "ts": "2026-12-26T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-127"}}
+{"event_id": "E00789", "ts": "2026-12-26T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-141"}}
+{"event_id": "E00790", "ts": "2026-12-26T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-142"}}
+{"event_id": "E00791", "ts": "2026-12-26T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00792", "ts": "2026-12-26T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00793", "ts": "2026-12-26T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00794", "ts": "2026-12-26T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00795", "ts": "2026-12-26T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00796", "ts": "2026-12-26T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00797", "ts": "2026-12-26T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00798", "ts": "2026-12-27T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00799", "ts": "2026-12-27T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00800", "ts": "2026-12-27T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00801", "ts": "2026-12-27T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00780", "ts": "2026-12-26T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 48, "po_id": "PO-044"}}
+{"event_id": "E00783", "ts": "2026-12-26T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00802", "ts": "2026-12-27T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00803", "ts": "2026-12-27T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00804", "ts": "2026-12-27T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00805", "ts": "2026-12-27T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00806", "ts": "2026-12-27T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00807", "ts": "2026-12-27T09:00:00", "type": "po_created", "payload": {"po_id": "PO-023", "sku": "AL-COIL", "qty": 83, "eta": "2027-01-08"}}
+{"event_id": "E00808", "ts": "2026-12-27T09:00:00", "type": "po_created", "payload": {"po_id": "PO-053", "sku": "PAINT-BLUE", "qty": 38, "eta": "2026-12-31"}}
+{"event_id": "E00809", "ts": "2026-12-27T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00810", "ts": "2026-12-27T10:00:00", "type": "receipt", "payload": {"sku": "AL-COIL", "qty": 74, "po_id": "PO-020"}}
+{"event_id": "E00811", "ts": "2026-12-27T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-BLUE", "qty": 37, "po_id": "PO-052"}}
+{"event_id": "E00812", "ts": "2026-12-27T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00813", "ts": "2026-12-27T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00814", "ts": "2026-12-27T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00815", "ts": "2026-12-27T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00803", "ts": "2026-12-27T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00816", "ts": "2026-12-27T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00817", "ts": "2026-12-27T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00818", "ts": "2026-12-27T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00819", "ts": "2026-12-27T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-129"}}
+{"event_id": "E00820", "ts": "2026-12-27T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-132"}}
+{"event_id": "E00821", "ts": "2026-12-27T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-138"}}
+{"event_id": "E00822", "ts": "2026-12-27T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00823", "ts": "2026-12-27T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00824", "ts": "2026-12-27T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00825", "ts": "2026-12-27T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00826", "ts": "2026-12-27T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00827", "ts": "2026-12-27T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00828", "ts": "2026-12-27T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00829", "ts": "2026-12-28T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00830", "ts": "2026-12-28T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00831", "ts": "2026-12-28T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "broken json
+{"event_id": "E00832", "ts": "2026-12-28T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00833", "ts": "2026-12-28T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00834", "ts": "2026-12-28T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00835", "ts": "2026-12-28T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00836", "ts": "2026-12-28T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00837", "ts": "2026-12-28T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00838", "ts": "2026-12-28T09:00:00", "type": "po_created", "payload": {"po_id": "PO-030", "sku": "CU-WIRE", "qty": 338, "eta": "2027-01-03"}}
+{"event_id": "E00839", "ts": "2026-12-28T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00840", "ts": "2026-12-28T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 150, "po_id": "PO-006"}}
+{"event_id": "E00841", "ts": "2026-12-28T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-ROD", "qty": 140, "po_id": "PO-013"}}
+{"event_id": "E00842", "ts": "2026-12-28T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00843", "ts": "2026-12-28T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00844", "ts": "2026-12-28T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00845", "ts": "2026-12-28T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00846", "ts": "2026-12-28T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00847", "ts": "2026-12-28T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00848", "ts": "2026-12-28T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00849", "ts": "2026-12-28T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-136"}}
+{"event_id": "E00840", "ts": "2026-12-28T10:00:00", "type": "receipt", "payload": {"sku": "STEEL-SHEET", "qty": 150, "po_id": "PO-006"}}
+{"event_id": "E00850", "ts": "2026-12-28T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-134"}}
+{"event_id": "E00851", "ts": "2026-12-28T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-147"}}
+{"event_id": "E00852", "ts": "2026-12-28T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00853", "ts": "2026-12-28T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00854", "ts": "2026-12-28T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00855", "ts": "2026-12-28T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00856", "ts": "2026-12-28T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00857", "ts": "2026-12-28T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00858", "ts": "2026-12-28T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00859", "ts": "2026-12-29T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00860", "ts": "2026-12-29T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00861", "ts": "2026-12-29T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00862", "ts": "2026-12-29T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00863", "ts": "2026-12-29T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00864", "ts": "2026-12-29T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00865", "ts": "2026-12-29T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00866", "ts": "2026-12-29T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00867", "ts": "2026-12-29T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00868", "ts": "2026-12-29T09:00:00", "type": "po_created", "payload": {"po_id": "PO-008", "sku": "STEEL-SHEET", "qty": 149, "eta": "2027-01-05"}}
+{"event_id": "E00869", "ts": "2026-12-29T09:00:00", "type": "po_created", "payload": {"po_id": "PO-038", "sku": "PVC-GRAN", "qty": 152, "eta": "2027-01-03"}}
+{"event_id": "M928", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 5}}
+{"event_id": "E00870", "ts": "2026-12-29T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00871", "ts": "2026-12-29T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00872", "ts": "2026-12-29T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00871", "ts": "2026-12-29T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00873", "ts": "2026-12-29T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00874", "ts": "2026-12-29T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00875", "ts": "2026-12-29T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00876", "ts": "2026-12-29T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00877", "ts": "2026-12-29T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00878", "ts": "2026-12-29T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-152"}}
+{"event_id": "E00879", "ts": "2026-12-29T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00880", "ts": "2026-12-29T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00881", "ts": "2026-12-29T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "M942", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 5}}
+{"event_id": "E00882", "ts": "2026-12-29T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00883", "ts": "2026-12-29T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00884", "ts": "2026-12-29T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00885", "ts": "2026-12-29T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00886", "ts": "2026-12-30T00:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00887", "ts": "2026-12-30T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00888", "ts": "2026-12-30T02:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00889", "ts": "2026-12-30T03:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00890", "ts": "2026-12-30T04:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00891", "ts": "2026-12-30T05:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00892", "ts": "2026-12-30T06:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00893", "ts": "2026-12-30T07:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00894", "ts": "2026-12-30T08:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00895", "ts": "2026-12-30T09:00:00", "type": "po_created", "payload": {"po_id": "PO-016", "sku": "STEEL-ROD", "qty": 121, "eta": "2027-01-09"}}
+{"event_id": "E00887", "ts": "2026-12-30T01:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00896", "ts": "2026-12-30T09:00:00", "type": "po_created", "payload": {"po_id": "PO-046", "sku": "PAINT-RED", "qty": 42, "eta": "2027-01-03"}}
+{"event_id": "E00897", "ts": "2026-12-30T09:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00898", "ts": "2026-12-30T10:00:00", "type": "receipt", "payload": {"sku": "CU-WIRE", "qty": 303, "po_id": "PO-029"}}
+{"event_id": "E00899", "ts": "2026-12-30T10:00:00", "type": "receipt", "payload": {"sku": "PVC-GRAN", "qty": 114, "po_id": "PO-037"}}
+{"event_id": "E00900", "ts": "2026-12-30T10:00:00", "type": "receipt", "payload": {"sku": "PAINT-RED", "qty": 54, "po_id": "PO-045"}}
+{"event_id": "E00901", "ts": "2026-12-30T10:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00902", "ts": "2026-12-30T11:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00903", "ts": "2026-12-30T12:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00904", "ts": "2026-12-30T13:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00905", "ts": "2026-12-30T14:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00906", "ts": "2026-12-30T15:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00907", "ts": "2026-12-30T16:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00908", "ts": "2026-12-30T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-133"}}
+{"event_id": "E00909", "ts": "2026-12-30T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-137"}}
+{"event_id": "E00910", "ts": "2026-12-30T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-144"}}
+{"event_id": "E00911", "ts": "2026-12-30T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-148"}}
+{"event_id": "E00912", "ts": "2026-12-30T16:00:00", "type": "order_shipped", "payload": {"order_id": "O-149"}}
+{"event_id": "E00913", "ts": "2026-12-30T17:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00914", "ts": "2026-12-30T18:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00915", "ts": "2026-12-30T19:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00916", "ts": "2026-12-30T20:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00917", "ts": "2026-12-30T21:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00918", "ts": "2026-12-30T22:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}
+{"event_id": "E00919", "ts": "2026-12-30T23:00:00", "type": "heartbeat", "payload": {"source": "erp-connector"}}

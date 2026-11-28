@@ -1,0 +1,26 @@
+{"id": "c01", "day": 20, "text": "restock the low items", "context": "", "intended": {"scope": "low:net", "quantity": "qty:min"}, "should_ask": true}
+{"id": "c02", "day": 20, "text": "restock the low items", "context": "", "intended": {"scope": "low:orders", "quantity": "qty:lead"}, "should_ask": true}
+{"id": "c03", "day": 20, "text": "restock the low items", "context": "Steel rod 12mm: net availability 63 kg is below safety stock 100 kg", "intended": {"scope": "low:net", "quantity": "qty:min"}, "should_ask": true}
+{"id": "c04", "day": 20, "text": "top up the low stock, just the minimum", "context": "Steel rod 12mm: net availability 63 kg is below safety stock 100 kg", "intended": {"scope": "low:net", "quantity": "qty:min"}, "should_ask": false}
+{"id": "c05", "day": 20, "text": "restock whatever is holding up customer orders, minimum only", "context": "", "intended": {"scope": "low:orders", "quantity": "qty:min"}, "should_ask": false}
+{"id": "c06", "day": 20, "text": "replenish the short items until the next delivery", "context": "", "intended": {"scope": "low:net", "quantity": "qty:lead"}, "should_ask": true}
+{"id": "c07", "day": 20, "text": "restock the low items before the customers' deadlines", "context": "", "intended": {"scope": "low:orders", "quantity": "qty:min"}, "should_ask": true}
+{"id": "c08", "day": 20, "text": "restock the low items for the late orders and cover the next two weeks", "context": "", "intended": {"scope": "low:orders", "quantity": "qty:lead"}, "should_ask": false}
+{"id": "c09", "day": 20, "text": "buy more paint", "context": "", "intended": {"sku": "PAINT-RED", "quantity": "qty:min"}, "should_ask": true}
+{"id": "c10", "day": 20, "text": "buy more red paint, just the bare minimum", "context": "", "intended": {"quantity": "qty:min"}, "should_ask": false}
+{"id": "c11", "day": 20, "text": "order more steel rod to cover the next two weeks", "context": "", "intended": {"quantity": "qty:lead"}, "should_ask": false}
+{"id": "c12", "day": 20, "text": "order more steel", "context": "", "intended": {"sku": "STEEL-ROD", "quantity": "qty:lead"}, "should_ask": true}
+{"id": "c13", "day": 20, "text": "restock 50 kg of PVC granules", "context": "", "intended": {}, "should_ask": false}
+{"id": "c14", "day": 20, "text": "restock pvc", "context": "", "intended": {"quantity": "qty:lead"}, "should_ask": true}
+{"id": "c15", "day": 20, "text": "restock copper wire", "context": "", "intended": {"quantity": "qty:min"}, "should_ask": false}
+{"id": "c16", "day": 20, "text": "top up blue paint", "context": "", "intended": {"quantity": "qty:lead"}, "should_ask": true}
+{"id": "c17", "day": 20, "text": "replenish the red paint until the next delivery", "context": "", "intended": {"quantity": "qty:lead"}, "should_ask": false}
+{"id": "c18", "day": 20, "text": "when will the order arrive?", "context": "", "intended": {"order": "order.purchase"}, "should_ask": false}
+{"id": "c19", "day": 20, "text": "is the order going to ship before the deadline?", "context": "", "intended": {"order": "order.customer"}, "should_ask": false}
+{"id": "c20", "day": 20, "text": "what is the status of the order?", "context": "", "intended": {"order": "order.purchase"}, "should_ask": true}
+{"id": "c21", "day": 20, "text": "check the order", "context": "", "intended": {"order": "order.customer"}, "should_ask": true}
+{"id": "c22", "day": 20, "text": "what is the status of the order?", "context": "the supplier said it is on the truck", "intended": {"order": "order.purchase"}, "should_ask": false}
+{"id": "c23", "day": 15, "text": "restock the low items", "context": "", "intended": {"scope": "low:orders", "quantity": "qty:min"}, "should_ask": true}
+{"id": "c24", "day": 15, "text": "restock the low items, just the minimum", "context": "", "intended": {"scope": "low:net", "quantity": "qty:min"}, "should_ask": false}
+{"id": "c25", "day": 15, "text": "restock the low items until the next delivery", "context": "", "intended": {"scope": "low:net", "quantity": "qty:lead"}, "should_ask": false}
+{"id": "c26", "day": 15, "text": "restock 100 L of red paint", "context": "", "intended": {}, "should_ask": false}

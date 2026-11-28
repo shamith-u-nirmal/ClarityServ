@@ -1,0 +1,9 @@
+{
+  "STEEL-SHEET": {"name": "Steel sheet 2mm", "unit": "kg", "lead_days": 7, "safety": 150, "supplier": "Ironwood Metals", "aliases": ["steel", "sheet"], "typical_qty": 120},
+  "STEEL-ROD":   {"name": "Steel rod 12mm", "unit": "kg", "lead_days": 10, "safety": 100, "supplier": "Ironwood Metals", "aliases": ["steel", "rod"], "typical_qty": 80},
+  "AL-COIL":     {"name": "Aluminium coil", "unit": "kg", "lead_days": 12, "safety": 80, "supplier": "Northfield Alloys", "aliases": ["aluminium", "aluminum", "coil"], "typical_qty": 60},
+  "CU-WIRE":     {"name": "Copper wire 4mm", "unit": "m", "lead_days": 6, "safety": 300, "supplier": "Redline Cables", "aliases": ["copper", "wire"], "typical_qty": 250},
+  "PVC-GRAN":    {"name": "PVC granules", "unit": "kg", "lead_days": 5, "safety": 100, "supplier": "Polymix Supplies", "aliases": ["pvc", "granules", "plastic"], "typical_qty": 90},
+  "PAINT-RED":   {"name": "Red epoxy paint", "unit": "L", "lead_days": 4, "safety": 40, "supplier": "Colorcoat Ltd", "aliases": ["paint", "red"], "typical_qty": 30},
+  "PAINT-BLUE":  {"name": "Blue epoxy paint", "unit": "L", "lead_days": 4, "safety": 40, "supplier": "Colorcoat Ltd", "aliases": ["paint", "blue"], "typical_qty": 30}
+}
